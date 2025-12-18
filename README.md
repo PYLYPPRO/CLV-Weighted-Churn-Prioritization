@@ -1,2 +1,3 @@
 # CLV-Weighted-Churn-Prioritization
 The models (prototype) can all predict who will Student churn. Model answers who we should save first, based on financial return. • Distinct Advantage: This model shifts the focus from purely statistical accuracy to financial optimization and resource efficiency. In a commercial or large-scale educational setting, resources...
+<img width="923" height="637" alt="ONET=0017-1" src="https://github.com/user-attachments/assets/ee88d48e-fbbe-4cde-a159-4d87c22ee8be" />
